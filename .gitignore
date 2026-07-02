@@ -1,0 +1,38 @@
+# Local environment
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Airflow runtime files
+airflow/logs/
+airflow/config/
+airflow/plugins/
+
+# Generated project artifacts
+mlflow/
+models/*.pkl
+reports/monitoring/*.html
+data/processed/
+
+# Docker and database state
+*.db
+*.sqlite
+*.sqlite3
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
